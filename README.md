@@ -2,6 +2,7 @@
 
 A binary patch for **Opus-CBCS 1.79** (DOS BBS, 1997), which has several year-2000 bugs.
 There was never an official Y2K update for Opus. 1.79 is the last release.
+The original Opus software is at <https://www.sentry.org/~trev/opus/>.
 
 `bin/OPUS.EXE` is the patched program. It replaces `OPUS.EXE` from `oexe179.zip`.
 The 1.79 utilities were checked too, and `bin/` has patched copies of the ones with
